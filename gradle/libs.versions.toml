@@ -33,7 +33,7 @@ dagger-runtime = { module = "com.google.dagger:dagger", version.ref = "dagger" }
 dagger-compiler = { module = "com.google.dagger:dagger-compiler", version.ref = "dagger" }
 dagger-hilt-runtime = { module = "com.google.dagger:hilt-android", version.ref = "dagger" }
 dagger-hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "dagger" }
-dagger-hilt-navigationCompose = "androidx.hilt:hilt-navigation-compose:1.0.0"
+dagger-hilt-navigationCompose = "androidx.hilt:hilt-navigation-compose:1.4.0"
 
 incap-compiler = { module = "net.ltgt.gradle.incap:incap-processor", version.ref = "incap" }
 incap-core = { module = "net.ltgt.gradle.incap:incap", version.ref = "incap" }
